@@ -18,13 +18,14 @@ Ambos contenedores se comunican mediante la red interna de Docker Compose.
 ### Dockerfile
 
 Contiene la configuración de PHP y Apache.
+'''
 
-'FROM php:8.2-apache
-
-RUN docker-php-ext-install mysqli
-
-COPY . /var/www/html/'
-
+    FROM php:8.2-apache
+    
+    RUN docker-php-ext-install mysqli
+    
+    COPY . /var/www/html/
+'''
 ### docker-compose.yml
 
 Define ambos contenedores y la comunicación entre ellos.
@@ -75,7 +76,8 @@ version: '3.9'
 Abrir una terminal dentro de la carpeta del proyecto y ejecutar:
 
 '''
-docker compose up --build
+    
+    docker compose up --build
 '''
 
 ## Cómo acceder a la aplicación?
@@ -98,5 +100,6 @@ Tabla: 'notas'
 ## Cómo detener los contenedores?
 
 '''
-docker compose down
+    
+    docker compose down
 '''
